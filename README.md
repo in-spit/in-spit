@@ -38,4 +38,4 @@ Check out [The forge](https://forge.inspitt.nl/) or the [repo](https://github.co
 
 ## The rest of my work:
 > For all my completed work, look either at my github page (where you are right now),
-> or move over to my portfolio page: https://portfolio.inspitt.nl
+> or move over to my portfolio page: https://portfolio.inspitt.xyz
