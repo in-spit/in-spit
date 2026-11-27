@@ -14,10 +14,12 @@
 ## Current skillset
  ### -Html, Css and Js - web design
  ### -Basic C++ rendering - OpenGL
+ ### -Bash CLI app development
+ ### -Python server architecture - Cryptography
  -More to be added of course
 <br/>
 <div>
-    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,js,cpp,bash" />
+    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,js,cpp,bash,python" />
 </div>
 
 
