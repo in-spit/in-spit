@@ -17,16 +17,15 @@
  -More to be added of course
 <br/>
 <div>
-    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,css,html,js,cpp" />
+    <img src="https://skillicons.dev/icons?i=vscode,visualstudio,js,cpp,bash" />
 </div>
 
 
 ## Working on
-### -A webserver written in ASP.net with C#
+### Bashful, an end-to-end encrypted chatting service, right in your terminal. 
 
-Check out [Ouroboros](https://discord.gg/ecpZqNqytT/) here (closed beta for the time being)
-
-`webserver` `asp.net` `C#`
+Check out [Bashful](https://github.com/in-spit/bashful)
+`Chatting` `Bash` `Python` `live`
 
 ### -Learning basic electronics
 
@@ -34,8 +33,8 @@ No related projects yet
 
 ### -Figuring out 3d printing and prototyping things with real life purpose.
 
-Check out [The forge](https://forge.inspitt.nl/) or the [repo](https://github.com/in-spit/TheForge/)
+~~Check out [The forge](https://forge.inspitt.nl/) or the [repo](https://github.com/in-spit/TheForge/)~~ cancelled for the time being.
 
 ## The rest of my work:
 > For all my completed work, look either at my github page (where you are right now),
-> or move over to my portfolio page: https://portfolio.inspitt.xyz
+> or move over to my portfolio page: https://inspitt.xyz
